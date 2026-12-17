@@ -1,0 +1,18 @@
+# Build output
+build/
+app/build/
+.gradle/
+*.apk
+*.aab
+*.dex
+
+# Local machine files
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Signing keys never belong in the repo
+*.jks
+*.keystore
